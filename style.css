@@ -1,4 +1,6 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Anybody:ital,wght@0,100..900;1,100..900&display=swap');
+
 * {
     margin: 0;
     padding: 0;
@@ -25,6 +27,7 @@ header {
     position: sticky;
     width: 100%;
     top: 0;
+    z-index: 1000;
 }
 
 .desktop-menu {
@@ -61,7 +64,6 @@ header {
     color: #000000;
 }
 
-
 .hamburger {
     display: none;
 }
@@ -77,7 +79,8 @@ header {
     width: 80%;
 }
 
-.btn-primary, .btn-secondary {
+.btn-primary,
+.btn-secondary {
     display: inline-block;
     background-color: #5f6ad4;
     padding: 20px;
@@ -94,8 +97,8 @@ header {
 }
 
 .hero {
-    height: calc(100vh -  4.5rem);
-    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),url('https://mobirise.com/extensions/retreatm5/outdoor-yoga-classes/assets/images/pexels-min-an-1234035.jpg') bottom/ cover no-repeat; 
+    height: calc(100vh - 4.5rem);
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://mobirise.com/extensions/retreatm5/outdoor-yoga-classes/assets/images/pexels-min-an-1234035.jpg') bottom/cover no-repeat;
     display: flex;
 }
 
@@ -107,7 +110,6 @@ header {
     gap: 1rem;
 }
 
-
 .hero h1 {
     font-size: 5rem;
     font-weight: 400;
@@ -115,7 +117,6 @@ header {
     text-transform: uppercase;
     text-align: center;
 }
-
 
 .btn {
     padding: 0.9375rem 3.75rem;
@@ -130,13 +131,11 @@ header {
 
 .btn:hover {
     background-color: #fafaf6;
-    color:black;
+    color: black;
 }
 
-
 .yoga {
-    /* */
-    background: linear-gradient(rgba(152, 151, 151, 0.5), rgba(111, 111, 111, 0.5)), url('https://mobirise.com/extensions/retreatm5/outdoor-yoga-classes/assets/images/pexels-lucas-pezeta-2121066.jpg');;
+    background: linear-gradient(rgba(152, 151, 151, 0.5), rgba(111, 111, 111, 0.5)), url('https://mobirise.com/extensions/retreatm5/outdoor-yoga-classes/assets/images/pexels-lucas-pezeta-2121066.jpg') center/cover no-repeat;
     margin-top: 6rem;
     border-radius: 25px;
     height: 90vh;
@@ -161,34 +160,29 @@ header {
     font-weight: 700;
     text-align: center;
 }
+
 .yoga .content p {
     text-align: center;
     font-size: 1.5rem;
     font-weight: 700;
 }
 
-
 .info-boxs {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap : 5rem;
+    gap: 5rem;
     margin-block: 6rem;
 }
-
 
 .box {
     display: flex;
     flex-direction: column;
     gap: 1.5625rem;
-    /* padding: 0 1.5rem; */
-    /* margin: 0 1.5rem; */
 }
 
-
-.box  img  {
+.box img {
     border-radius: 15px;
 }
-
 
 .box h1 {
     font-size: 1.5625rem;
@@ -201,7 +195,6 @@ header {
 }
 
 .prefect-condition {
-
     height: 438px;
     background: linear-gradient(rgba(152, 151, 151, 0.5), rgba(111, 111, 111, 0.5)), url('https://mobirise.com/extensions/retreatm5/outdoor-yoga-classes/assets/images/pexels-andrea-piacquadio-3779750.jpeg') center/cover no-repeat;
     display: flex;
@@ -209,7 +202,6 @@ header {
     align-items: center;
     padding-block: 2rem;
     background-attachment: fixed;
-    
 }
 
 .prefect-condition h2 {
@@ -225,10 +217,7 @@ header {
     font-weight: 400;
 }
 
-
-
 .yoga-classes {
-
     height: 355.188px;
     background: linear-gradient(rgba(152, 151, 151, 0.5), rgba(111, 111, 111, 0.5)), url('https://mobirise.com/extensions/retreatm5/outdoor-yoga-classes/assets/images/pexels-lucas-pezeta-2985098.jpg') center/cover no-repeat;
     display: flex;
@@ -257,38 +246,33 @@ footer {
     padding: 2rem;
 }
 
+/* Tablet and mobile phones */
 
-/* tablet and mobile phones */
-@media(max-width: 768px) {
+@media (max-width: 768px) {
 
-
-    .desktop-menu{
+    .desktop-menu {
         display: none;
     }
 
     header {
         height: 0;
-        /* max-width: 90%; */
     }
 
-    i {
-        z-index: 11111;
-    }
-/*  */
     .hamburger {
         display: flex;
         justify-content: center;
         align-items: center;
-        position: absolute;
+        position: fixed;
         background-color: #5f6ad4;
         color: white;
-        /* padding: 15px; */
         width: 50px;
         height: 50px;
         top: 7%;
         right: 5%;
         border-radius: 50%;
         font-size: 2rem;
+        z-index: 10001;
+        cursor: pointer;
     }
 
     .mobile-menu {
@@ -296,21 +280,22 @@ footer {
         justify-content: center;
         position: fixed;
         background-color: #2b2b2b;
-        inset: 0 0 0 0;
+        inset: 0;
         color: white;
         transform: translateX(0%);
         transition: transform 350ms ease-in-out;
+        z-index: 10000;
     }
 
     .mobile-menu[data-visible="false"] {
         transform: translateX(100%);
     }
 
-    .hamburger i[data-visible="true"]{
+    .hamburger i[data-visible="true"] {
         display: block;
     }
 
-    .hamburger i[data-visible="false"]{
+    .hamburger i[data-visible="false"] {
         display: none;
     }
 
@@ -328,7 +313,6 @@ footer {
         flex-direction: column;
         align-items: center;
         justify-content: center;
-      
     }
 
     .mobile-menu h1 {
@@ -339,34 +323,15 @@ footer {
     }
 
     .mobile-menu a {
-        color: white !important;
+        color: white;
     }
 
-
     .hero {
-          height: 100vh;  
+        height: 100vh;
     }
 
     .hero h1 {
         font-size: 3.0625rem;
-    }
-
-
-    .yoga .content h1 {
-        font-size: 3.125rem;
-        /* font-weight: 700;
-        text-align: center; */
-    }
-    
-    .yoga .content p {
-        /* text-align: center; */
-        font-size: 2.1875rem;
-        /* font-weight: 700; */
-    }
-
-
-    .yoga .content {
-        margin-bottom: 2rem;
     }
 
     .yoga .content h1 {
@@ -378,20 +343,20 @@ footer {
         font-size: 1.3125rem;
     }
 
+    .yoga .content {
+        margin-bottom: 2rem;
+    }
+
     .info-boxs {
         grid-template-columns: 1fr;
     }
 
     .prefect-condition h2 {
-        
         font-size: 2.125rem;
-        
     }
-    
+
     .prefect-condition p {
-       
         font-size: 1.125rem;
-        
     }
 
     .yoga-box {

@@ -1,0 +1,322 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Anybody, sans-serif;
+    background-color: #d6d6cf;
+}
+.container{
+    width: min(90% , 1120px);
+    margin-inline: auto;
+}
+img{
+    width: 100%;
+}
+
+header{
+    background-color: #f9f6f6;
+    height: 5.5rem;
+    position: sticky;
+    width: 100%;
+    top: 0;
+}
+
+.desktop-menus{
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+    margin: auto;
+    
+}
+.menus{
+    display: flex;
+    gap: 40px;
+}
+
+.menus li{
+    list-style: none;
+}
+
+.menus li a{
+    text-decoration: none;
+    font-family: Anybody, sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 26px;
+    color: black;
+}
+
+.menus li a:hover{
+    color:  #5f6ad4;;
+}
+
+.hamburger {
+    display: none;
+}
+
+.mobile-menus{
+        display: none;
+}
+.menus-action {
+    display: flex;        
+    flex-direction: column;
+    /* gap: 5px; */
+    width: 100%;
+
+    
+}
+
+.btn-primary , .btn-secondary {
+    display: inline-block;
+    text-decoration: none;
+    padding:15px;
+    margin: 5px;
+    border-radius: 5px;
+    background-color: #5f6ad4;
+    text-align: center;
+    font-family: Anybody, sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: #fff;
+}
+.btn-secondary{
+    background-color: transparent;
+    border: 2px solid white;    
+}
+
+.hero{
+    height: calc(100vh - 5.5rem);
+    background: linear-gradient(rgba(0,0,0,0.7),rgba(55, 49, 49, 0.4)) ,url("https://mobirise.com/extensions/retreatm5/outdoor-yoga-classes/assets/images/pexels-min-an-1234035.jpg") center/ cover no-repeat;
+    display: flex;
+}
+
+.hero .container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 15px;
+}
+.hero h1{
+    font-family: Anybody, sans-serif;
+    font-size: 3.5rem;
+    /* line-height: 70px; */
+    font-weight: 100;
+    color: #fff;
+    text-transform: capitalize;
+    text-align: center;
+}
+
+.btn{
+    padding: 0.9375rem 3.75rem;
+    font-size: 1.25rem;
+    background-color: #5f6ad4;
+    color: white;
+    border: none;
+    border-radius: 0.625rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover{
+    background-color: #f9f6f6;
+    color: #2B2B2B;
+}
+
+.yoga{
+    background: linear-gradient(rgba(0,0,0,0.6),rgba(55, 49, 49, 0.4)) ,url("https://mobirise.com/extensions/retreatm5/outdoor-yoga-classes/assets/images/pexels-lucas-pezeta-2121066.jpg") top/ cover no-repeat;
+    margin-top: 6rem;
+    border-radius: 20px;
+    height: 90vh;
+    display: flex;
+    align-items: flex-end;
+}
+
+.yoga .content{
+    display: flex;
+    flex-direction: column;
+    margin-inline: auto;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    max-width: 728px;
+    margin-bottom: 5rem;
+    
+}
+.yoga .content h1{
+    font-family: Anybody, sans-serif;
+    font-size: 3.125rem;
+    font-weight: 700;
+    line-height: 50px;
+    color: #fff;
+    text-align: center;
+
+}
+
+.yoga .content p{
+    font-family: Anybody, sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 32px;
+    color: #fff;
+    text-align: center;
+}
+.boxes{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.info-box{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap : 1.6rem;
+    margin-block: 6rem;
+    border-radius: 20px;
+}
+
+
+.boxes img {
+    /* width: 100%;
+    height: 100%;
+    object-fit: cover; */
+    border-radius: 15px;
+    /* display: block; */
+}
+
+.boxes h1{
+    font-family: Anybody, sans-serif;
+    font-size: 25px;
+    font-weight: 400;
+    line-height: 32px;
+    color: #2b2b2b;
+    
+}
+.boxes p{
+    font-family: Anybody, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 26px;
+    color: #646464;
+}
+
+        /* Media desing */
+@media (max-width: 768px) {
+
+    .desktop-menus {
+        display: none;
+    }
+
+    header {
+        height: 0;
+    }
+    i {
+        z-index: 11111;
+    }
+   
+    .hamburger {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #5f6ad4;
+        color: white;
+        position: absolute;
+        width: 50px;
+        height: 50px;
+        top: 25px; /* 20px ayaa ka fiican 10% si uusan u dhaqaaqin */
+        right: 5%;
+        border-radius: 50%;
+        font-size: 1.25rem;
+    }
+
+    .mobile-menus{
+        /* width: 100%; */
+        display: flex;
+        justify-content: center;
+        position: fixed;
+        background-color: #2B2B2B;
+        inset: 0 0 0 0;
+        color: white;
+        transform: translateX(0%);
+        transition: transform 350ms ease-in-out;
+    }
+    .mobile-menus[data-visible="false"] {
+        transform: translateX(100%);
+    }
+
+    .hamburger i[data-visible="true"]{
+        display: block;
+    }
+
+    .hamburger i[data-visible="false"]{
+        display: none;
+    }
+
+    .mobile-menus .navigation{
+        width: 100%;
+        margin: 5rem;
+        gap: 2rem;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+    .mobile-menus .navigation .menus{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .mobile-menus h1{
+        font-family: Anybody, sans-serif;
+        font-size: 29px;
+        font-weight: 700;
+        line-height: 29px;
+        color: #f9f9f9;
+        border-bottom: 1px solid white;
+        padding: 10px;
+    }
+
+    .mobile-menus a {
+        color: white !important;
+        font-family: Anybody, sans-serif;
+        font-size: 16px;
+        font-weight: 500;
+        line-height: 23px;
+    }
+
+    .hero{
+        height: 100vh;
+    }
+    
+    .hero h1{
+        font-size: 2.5rem;
+    }
+
+    .yoga .content{
+        margin-bottom: 5rem;
+        /* margin: 0 10px; */
+    }
+
+    .yoga .content h1{
+        font-family: Anybody, sans-serif;
+        font-size: 38px;
+        font-weight: 700;
+        line-height: 46px;
+    
+    }
+    .yoga .content p{
+        font-family: Anybody, sans-serif;
+        font-size: 22px;
+        font-weight: 700;
+        line-height: 26px;
+    }
+
+    .info-box{
+        grid-template-columns: 1fr;
+    }
+    
+}
